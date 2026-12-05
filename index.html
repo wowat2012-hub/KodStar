@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1120">
+  <meta name="description" content="КодСтарт — понятный старт в программировании. Изучай Python с нуля, смотри уроки и проверь свои знания.">
+  <title>КодСтарт — начни программировать с нуля</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/videos.js" defer></script>
+  <script src="js/quiz.js" defer></script>
+  <script src="js/form.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="КодСтарт — главная"><span class="brand-mark">&lt;/&gt;</span><span>Код<span class="brand-accent">Старт</span></span></a>
+      <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+      <nav id="main-nav" class="main-nav">
+        <a href="#home">Главная</a><a href="#about">О проекте</a><a href="#learning">Обучение</a><a href="#videos">Видео</a><a href="#quiz">Тест</a><a class="nav-cta" href="#contact">Оставить заявку</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="pulse-dot"></span> ТВОЙ ПЕРВЫЙ ШАГ В IT</div>
+          <h1>Начни программировать <span class="gradient-text">с нуля</span></h1>
+          <p class="hero-lead">Изучай Python, создавай собственные проекты и постепенно открывай для себя мир программирования.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#learning">Начать обучение <span>↗</span></a><a class="btn btn-ghost" href="#quiz">Определить свой уровень <span>→</span></a></div>
+          <div class="hero-meta"><div class="avatar-stack"><i>Py</i><i>{ }</i><i>01</i></div><span>Понятно даже тем, кто никогда не писал код</span></div>
+        </div>
+        <div class="code-visual reveal" aria-label="Декоративный пример кода Python">
+          <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
+          <div class="code-window">
+            <div class="window-top"><div class="window-dots"><b></b><b></b><b></b></div><span>hello_world.py</span><span class="window-status">● Python</span></div>
+            <div class="code-lines">
+              <div><em>01</em><code><span class="code-purple">name</span> = <span class="code-green">input</span>(<span class="code-yellow">"Как тебя зовут? "</span>)</code></div>
+              <div><em>02</em><code></code></div>
+              <div><em>03</em><code><span class="code-blue">print</span>(<span class="code-yellow">f"Привет, {name}!"</span>)</code></div>
+              <div><em>04</em><code></code></div>
+              <div><em>05</em><code><span class="code-comment"># Твой путь начинается здесь</span></code></div>
+            </div>
+            <div class="terminal"><span>➜</span> python hello_world.py <b>_</b></div>
+          </div>
+          <div class="float-chip chip-python"><span>🐍</span> Python 3</div><div class="float-chip chip-level"><span>✦</span> Уровень: новичок</div>
+        </div>
+      </div>
+      <div class="container hero-bottom"><span>ОБУЧЕНИЕ БЕЗ ЛИШНЕЙ СЛОЖНОСТИ</span><span class="hero-line"></span><span>ТЕОРИЯ · ПРАКТИКА · РЕЗУЛЬТАТ</span></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-heading reveal"><div class="eyebrow">ПОЧЕМУ КОДСТАРТ</div><h2>Программирование <span class="gradient-text">доступно каждому</span></h2><p>КодСтарт — образовательный проект для тех, кто хочет сделать первые шаги в IT. Двигаемся постепенно: от простых команд до собственных мини-проектов.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card reveal"><div class="feature-icon icon-blue">⌘</div><h3>Python с нуля</h3><p>Разбираем основы простым языком, с примерами и без перегруженной теории.</p><span class="card-index">01 / ОСНОВЫ</span></article>
+          <article class="feature-card reveal"><div class="feature-icon icon-teal">◈</div><h3>Практика и проекты</h3><p>Закрепляй знания на задачах, калькуляторах, играх и небольших приложениях.</p><span class="card-index">02 / ПРАКТИКА</span></article>
+          <article class="feature-card reveal"><div class="feature-icon icon-violet">◷</div><h3>Свой темп</h3><p>Возвращайся к урокам, повторяй сложные темы и учись тогда, когда удобно.</p><span class="card-index">03 / КОМФОРТ</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section learning-section" id="learning">
+      <div class="container">
+        <div class="section-heading reveal"><div class="eyebrow">МАРШРУТ ОБУЧЕНИЯ</div><h2>От первой строки <span class="gradient-text">до своего проекта</span></h2><p>Пять последовательных этапов помогут выстроить прочную базу и перейти к практике.</p></div>
+        <div class="roadmap">
+          <article class="road-card reveal"><div class="road-number">01</div><div class="road-content"><div class="road-top"><h3>Начало работы с Python</h3><span class="tag">СТАРТ</span></div><p>Знакомство с языком и инструментами разработки.</p><ul><li>Что такое Python</li><li>Установка Python</li><li>Первая программа</li><li>Команды print() и input()</li></ul></div></article>
+          <article class="road-card reveal"><div class="road-number">02</div><div class="road-content"><div class="road-top"><h3>Переменные и типы данных</h3><span class="tag">ОСНОВА</span></div><p>Учимся хранить, получать и обрабатывать информацию.</p><ul><li>Переменные</li><li>Числа и строки</li><li>Типы данных</li><li>Работа с данными</li></ul></div></article>
+          <article class="road-card reveal"><div class="road-number">03</div><div class="road-content"><div class="road-top"><h3>Условия и циклы</h3><span class="tag">ЛОГИКА</span></div><p>Добавляем программам возможность принимать решения и повторять действия.</p><ul><li>if и else</li><li>Условные конструкции</li><li>Цикл for</li><li>Цикл while</li></ul></div></article>
+          <article class="road-card reveal"><div class="road-number">04</div><div class="road-content"><div class="road-top"><h3>Функции</h3><span class="tag">СТРУКТУРА</span></div><p>Разделяем код на понятные блоки и используем его повторно.</p><ul><li>Создание функций</li><li>def</li><li>Параметры</li><li>return</li></ul></div></article>
+          <article class="road-card reveal"><div class="road-number">05</div><div class="road-content"><div class="road-top"><h3>Практика и создание игр</h3><span class="tag">ПРОЕКТЫ</span></div><p>Применяем знания и собираем первые законченные работы.</p><ul><li>Калькулятор</li><li>Простые игры</li><li>Мини-приложения</li><li>Практические проекты</li></ul></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section videos-section" id="videos">
+      <div class="container">
+        <div class="section-heading reveal"><div class="eyebrow">СМОТРИ И ПОВТОРЯЙ</div><h2>Видеоуроки <span class="gradient-text">по Python</span></h2><p>Уроки сгруппированы по темам. Выбери раздел и продолжай обучение в удобном темпе.</p></div>
+        <div class="video-notice"><span>ⓘ</span><p>В подборке — проверенные YouTube-источники. Часть уроков оформлена как тематические фрагменты большого курса с переходом к нужному моменту. Доступность встраивания зависит от настроек автора и региона.</p></div>
+        <div class="video-tabs" role="tablist" aria-label="Категории видео">
+          <button class="video-tab active" role="tab" aria-selected="true" data-category="start">Старт <small>4</small></button>
+          <button class="video-tab" role="tab" aria-selected="false" data-category="data">Переменные <small>4</small></button>
+          <button class="video-tab" role="tab" aria-selected="false" data-category="logic">Условия и циклы <small>4</small></button>
+          <button class="video-tab" role="tab" aria-selected="false" data-category="functions">Функции <small>3</small></button>
+          <button class="video-tab" role="tab" aria-selected="false" data-category="practice">Практика <small>3</small></button>
+        </div>
+        <div id="video-grid" class="video-grid" aria-live="polite"></div>
+        <div class="video-footer"><span>Не загружается плеер?</span><a id="video-open-link" href="https://www.youtube.com/watch?v=hW3mDG1KqDg" target="_blank" rel="noopener">Открыть урок на YouTube ↗</a></div>
+      </div>
+    </section>
+
+    <section class="section quiz-section" id="quiz">
+      <div class="container quiz-layout">
+        <div class="quiz-intro reveal"><div class="eyebrow">НЕБОЛЬШАЯ ДИАГНОСТИКА</div><h2>С чего начать <span class="gradient-text">тебе?</span></h2><p>Ответь на пять вопросов — и получи рекомендацию по направлению обучения. Это не экзамен, а способ подобрать удобную точку старта.</p><div class="quiz-side-note"><span>✦</span><p>Все ответы остаются в браузере до отправки результата. Позже можно будет подключить передачу в Telegram.</p></div></div>
+        <div class="quiz-card reveal">
+          <div class="quiz-progress"><span id="quiz-step-label">ВОПРОС 01 / 05</span><div class="progress-track"><span id="quiz-progress-bar"></span></div></div>
+          <form id="quiz-form">
+            <div id="quiz-questions"></div>
+            <div class="quiz-controls"><button type="button" id="quiz-back" class="btn btn-ghost" disabled>← Назад</button><button type="button" id="quiz-next" class="btn btn-primary">Далее →</button><button type="submit" id="quiz-submit" class="btn btn-primary" hidden>Узнать результат ↗</button></div>
+          </form>
+          <div id="quiz-result" class="quiz-result" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-copy reveal"><div class="eyebrow">ЕСТЬ ВОПРОС ИЛИ ИДЕЯ?</div><h2>Давай начнём <span class="gradient-text">твой путь</span></h2><p>Оставь заявку — укажи, что тебе интересно, и контакт, по которому можно ответить.</p><div class="contact-detail"><span class="detail-icon">✉</span><div><b>Обратная связь</b><small>Укажи Telegram или электронную почту</small></div></div><div class="contact-detail"><span class="detail-icon">⌁</span><div><b>Твоя цель важна</b><small>Подберём подходящую тему для старта</small></div></div></div>
+        <div class="form-card reveal">
+          <form id="lead-form" novalidate>
+            <div class="form-row"><label for="lead-name">Твоё имя *</label><input id="lead-name" name="name" type="text" placeholder="Например, Алексей" maxlength="80" required></div>
+            <div class="form-row"><label for="lead-contact">Telegram или электронная почта *</label><input id="lead-contact" name="contact" type="text" placeholder="@username или name@mail.com" maxlength="120" required><small class="field-hint">Можно указать @username, телефон или email</small></div>
+            <div class="form-row"><label for="lead-topic">Что интересует? *</label><select id="lead-topic" name="topic" required><option value="">Выбери направление</option><option>Python</option><option>Создание игр</option><option>Разработка сайтов</option><option>Создание приложений</option><option>Основы программирования</option><option>Другое</option></select></div>
+            <div class="form-row"><label for="lead-message">Сообщение</label><textarea id="lead-message" name="message" rows="4" maxlength="1000" placeholder="Расскажи, что хочешь изучить..."></textarea></div>
+            <button class="btn btn-primary submit-btn" id="lead-submit" type="submit">Отправить заявку <span>↗</span></button>
+            <p class="form-status" id="lead-status" role="status" aria-live="polite"></p>
+            <p class="privacy-note">Нажимая кнопку, ты соглашаешься использовать указанные данные только для ответа на обращение.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main"><div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark">&lt;/&gt;</span><span>Код<span class="brand-accent">Старт</span></span></a><p>Первый шаг в программирование — проще, чем кажется.</p></div><div class="footer-links"><b>Навигация</b><a href="#about">О проекте</a><a href="#learning">Обучение</a><a href="#videos">Видеоуроки</a><a href="#quiz">Тест</a></div><div class="footer-links"><b>Начни сейчас</b><a href="#quiz">Определить уровень</a><a href="#contact">Оставить заявку</a></div></div>
+    <div class="container footer-bottom"><span>© 2026 КодСтарт. Учись создавать.</span><a href="#home">Наверх ↑</a></div>
+  </footer>
+</body>
+</html>
