@@ -2,7 +2,7 @@
   const form = document.getElementById('lead-form');
   const status = document.getElementById('lead-status');
   const button = document.getElementById('lead-submit');
-  const endpoint = '/api/lead';
+  const endpoint = 'https://kodstar-telegram.wowat2012.workers.dev/api/lead';
   function show(message, kind) {
     status.textContent = message;
     status.className = `form-status ${kind || ''}`;
